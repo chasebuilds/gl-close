@@ -1,0 +1,111 @@
+# Synthetic demo close package. Harbor Lane Ceramics is made up; every number is invented.
+company = "Harbor Lane Ceramics, Inc. (synthetic)"
+period = "2026-12"
+currency = "USD"
+
+[files]
+accounts = "accounts.csv"
+trial_balance = "trial_balance.csv"
+activity = "activity.csv"
+subledgers = "subledgers.csv"
+receipts = "po_receipts.csv"
+posted_journal = "posted_journal.csv"
+tasks = "tasks.csv"
+status = "status.csv"
+flux_explanations = "flux_explanations.csv"
+
+[calendar]
+holidays = ["2026-11-26", "2026-12-25", "2027-01-01", "2027-01-18"]
+deadline_bd = 5
+capacity_hours = 8
+
+[tieout]
+subledger_tolerance = "1.00"
+schedule_tolerance = "0.01"
+
+[flux]
+abs_threshold = "5000.00"
+pct_threshold = 10
+rule = "and"
+
+[[accrual]]
+id = "AUDIT"
+name = "Year-end audit fee"
+method = "fixed"
+amount = "4500.00"
+debit = "6300"
+credit = "2100"
+
+[[accrual]]
+id = "UTIL"
+name = "Utilities, unbilled"
+method = "run_rate"
+history = ["2180.40", "2264.15", "2391.72", "2455.06"]
+periods = 3
+debit = "6200"
+credit = "2100"
+
+[[accrual]]
+id = "PAYROLL"
+name = "Wages earned Dec 28-31, paid Jan"
+method = "fixed"
+amount = "18240.00"
+debit = "6000"
+credit = "2200"
+
+[[accrual]]
+id = "GRNI"
+name = "Goods received, not invoiced"
+method = "po"
+debit = "1400"
+credit = "2100"
+
+[[prepaid]]
+id = "INS"
+name = "General liability insurance"
+amount = "14400.00"
+start = "2026-07-15"
+months = 12
+convention = "daily"
+asset_account = "1300"
+expense_account = "6500"
+
+[[prepaid]]
+id = "DESIGNSW"
+name = "Design software annual license"
+amount = "6000.00"
+start = "2026-03-01"
+months = 12
+convention = "full_month"
+asset_account = "1300"
+expense_account = "6400"
+
+[[prepaid]]
+id = "KILNSVC"
+name = "Kiln service contract"
+amount = "3250.00"
+start = "2026-12-10"
+months = 3
+convention = "daily"
+asset_account = "1300"
+expense_account = "6800"
+
+[[deferred_revenue]]
+id = "STUDIO"
+name = "Studio membership annual plans"
+amount = "36000.00"
+start = "2026-09-01"
+months = 12
+convention = "full_month"
+liability_account = "2400"
+revenue_account = "4100"
+
+[[deferred_revenue]]
+id = "GLAZE"
+name = "Wholesale glaze subscription"
+amount = "9999.99"
+start = "2026-11-17"
+months = 6
+convention = "daily"
+liability_account = "2400"
+revenue_account = "4100"

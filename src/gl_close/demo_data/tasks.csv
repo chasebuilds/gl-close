@@ -1,0 +1,15 @@
+id,name,owner,hours,due_bd,depends
+T01,AP cutoff and subledger close,Dana,4,1,
+T02,AR cutoff and final invoicing,Marco,4,1,
+T03,Bank reconciliation,Priya,6,2,
+T04,Payroll accrual,Priya,3,1,
+T05,"Accruals: audit, utilities, GRNI",Dana,5,2,T01
+T06,Prepaid amortization,Marco,2,2,
+T07,Deferred revenue release,Marco,3,2,T02
+T08,Fixed asset depreciation,Lee,3,2,
+T09,"Subledger reconciliations (AP, AR, FA)",Lee,6,3,T01;T02;T08
+T10,Inventory count adjustment,Dana,8,3,T05
+T11,Adjusted trial balance,Priya,4,4,T03;T04;T05;T06;T07;T09;T10
+T12,Flux analysis and explanations,Lee,6,4,T11
+T13,Controller review,Avery,8,5,T12
+T14,Financial statements and close package,Avery,6,5,T13

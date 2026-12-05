@@ -1,0 +1,26 @@
+account,name,type,control
+1000,"Cash, operating",asset,
+1200,Accounts receivable,asset,AR
+1210,Allowance for doubtful accounts,asset,AR
+1300,Prepaid expenses,asset,
+1400,Inventory,asset,
+1500,Fixed assets at cost,asset,FA
+1510,Accumulated depreciation,asset,FA
+2000,Accounts payable,liability,AP
+2100,Accrued expenses,liability,
+2200,Accrued payroll,liability,
+2400,Deferred revenue,liability,
+3000,Common stock,equity,
+3100,Retained earnings,equity,
+4000,Product revenue,revenue,
+4100,Membership and subscription revenue,revenue,
+5000,Cost of goods sold,expense,
+6000,Salaries and wages,expense,
+6100,Rent,expense,
+6200,Utilities,expense,
+6300,Professional fees,expense,
+6400,Software subscriptions,expense,
+6500,Insurance,expense,
+6600,Depreciation,expense,
+6700,Shipping and freight,expense,
+6800,Repairs and maintenance,expense,
