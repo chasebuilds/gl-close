@@ -163,6 +163,12 @@ pytest -q
 
 CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14 (`.github/workflows/ci.yml`).
 
+## Related projects
+
+- [je-testing](https://github.com/chasebuilds/je-testing): journal entry testing for audits
+- [fixed-assets](https://github.com/chasebuilds/fixed-assets): fixed asset register and depreciation
+- [bank-rules](https://github.com/chasebuilds/bank-rules): bank feed rule engine with conflict and shadowing lint
+
 ## License
 
 MIT, see [LICENSE](LICENSE). Copyright (c) 2026 chasebuilds.
