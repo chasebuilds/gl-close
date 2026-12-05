@@ -168,6 +168,7 @@ CI runs ruff and pytest on Ubuntu and Windows with Python 3.11 and 3.14 (`.githu
 - [je-testing](https://github.com/chasebuilds/je-testing): journal entry testing for audits
 - [fixed-assets](https://github.com/chasebuilds/fixed-assets): fixed asset register and depreciation
 - [bank-rules](https://github.com/chasebuilds/bank-rules): bank feed rule engine with conflict and shadowing lint
+- [inv-valuation](https://github.com/chasebuilds/inv-valuation): inventory costing and journal entries
 
 ## License
 
